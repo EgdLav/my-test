@@ -6,6 +6,6 @@ trait ResponseTrait
 {
     public function errors($m, $code, $errors)
     {
-        echo "console.log('version 1');";
+        echo "console.log('hotfix in master');";
     }
 }
